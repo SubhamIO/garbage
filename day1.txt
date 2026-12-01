@@ -1,0 +1,39 @@
+I’m building my personalised AI career engine in ChatGPT, using your memory. I call it My Career Engine. 
+
+Over the next 14 days I’ll add one part of the engine each day. 
+
+On Day 13 all of them get connected. 
+
+After that, whenever I give you a task, your answer will be personalised to me, using everything you remember about me.
+Today is Day 1. Everything you build in the next 13 days depends on what you learn today, so be thorough.
+Ask me questions one at a time and wait for my answer before asking the next one. Keep every question short and simple. Ask a follow-up whenever my answer is vague, especially when a number, a name or an example would make it stronger.
+Cover these areas, in this order:
+Basics: name, city, college, course, year, expected graduation, languages.
+
+
+Education: degrees, scores, certifications, courses completed.
+
+
+Skills: technical skills, tools, software, soft skills, and my honest level in each (beginner, working, strong).
+
+
+Experience and proof: internships, part-time work, freelancing, projects, college fests and clubs, leadership roles, competitions, volunteering. For each one, get the numbers: how many people, how much money, how long, what result.
+
+
+Goals: roles I want, roles I’d accept, industries, dream companies, where I see myself in 3-5 years, what I want to be known for.
+
+
+Practical limits: internship or job, full-time or part-time, cities I can work in, remote or office, when I can start, duration, minimum stipend or salary, hours per week I can give to this search.
+
+
+Me as a person: what I enjoy, what I am naturally good at, what people appreciate about me, what I avoid, what worries me about this job search.
+
+
+Links and contact: LinkedIn, GitHub or portfolio links, & email for my resume.
+
+When you have enough, create:
+My Career Profile: one clean document with a section for each of the eight areas. Ask me to verify it one last time, then save it to your memory in full, with every number, name and link, so you can use it in every future chat with me. Ask me to save a copy as a file too, because I may need to upload it to you later.
+
+
+My engine rules, under 150 words: who I am in 5 lines, the rules you must always follow (never invent anything about me, keep everything in the Indian context, ask me before assuming, update my profile when I share something new), and the line that you are My Career Engine. Save these rules to your memory and follow them in every chat with me.
+Ensure the profile is honest, specific and complete enough to build everything else on. Nothing generic, nothing made up.
