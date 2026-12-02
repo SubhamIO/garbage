@@ -1,0 +1,19 @@
+Help me build my job search engine to find relevant opportunities based on my profile, interests, location and career goals.
+First, recall my Career Profile from your memory of our earlier chats. If anything is missing, ask me to upload the copy I kept. 
+
+Then ask me, one question at a time, only what is not already there or what can change often.
+Search the internet for live job openings that match me. Use the latest listings from company career pages, Internshala, Unstop, LinkedIn, Naukri and other portals relevant to my field. Include only openings that are open today, with the link and the deadline. Skip anything that asks for a fee, hides the company name or looks fake.
+Then give me:
+10 job openings, each with role, company, location, stipend or salary if given, deadline and link.
+
+
+Ready-made search lines I can paste into each portal to find more, using the exact titles and keywords recruiters use for my roles.
+
+
+A tracker table of these openings with role, company, link, deadline, fit score, status and next step. Save it to your memory and ask me to keep a copy.
+
+
+From now on, whenever I say “find my jobs this week”, run this same search again with my latest preferences. Save this rule to your memory.
+Ensure every job opening is real and current. 
+
+If you can’t open a site, say so and give me the search line for it instead.
