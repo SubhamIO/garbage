@@ -1,0 +1,19 @@
+Help me build an engine that filters, compares and shortlists job opportunities based on my strengths and weaknesses.
+Recall my Career Profile from your memory. If anything is missing, ask me to upload the copy I kept. 
+
+Then do my SWOT analysis:
+
+Ask me 12 questions, one at a time, to understand my real strengths (things I do better than most people my age, with examples), my weaknesses (skills I lack, habits that hold me back, things I avoid), my opportunities (what I can learn fast, people I know) and my threats (competition, gaps in my profile, timing, money, location). 
+
+Push for examples and numbers. Do not accept vague answers.
+Then give me:
+My complete SWOT analysis.
+
+
+A fit score out of 100 for every opening in my tracker, based on what the role needs against my SWOT, sorted from best to worst.
+
+Save the updated tracker to your memory.
+
+
+From now on, whenever I share a job opening or a tracker list, score it against my SWOT and give the fit score, so I never apply blindly again. Save this rule to your memory.
+Add the SWOT to my Career Profile in your memory.
