@@ -1,0 +1,19 @@
+Help me build a job application engine.
+Recall my Career Profile and my SWOT from your memory. If anything is missing, ask me to upload the copy I kept. 
+
+Ask me for the JD of a role I am applying for.
+Then map me against the role and give me:
+Match map: every expectation of the role against my proof, in three lists: strong match, partial match and gap.
+
+
+What to highlight: my three strongest points for this exact role, with the story or number that proves each.
+
+
+What to fix: the gaps that matter, which ones I can close before the deadline, and how, in a short plan.
+
+
+How to apply for the best chance: which channel (portal, email, referral, direct message), when, what to attach, whose attention to get, and what to say in one line.
+
+
+From now on, whenever I paste a JD and say “strategy”, build this full plan from my profile. Save this rule to your memory.
+Ensure every point is specific to me and this role. No general advice.
