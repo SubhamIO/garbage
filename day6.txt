@@ -1,0 +1,19 @@
+Help me build my master resume, then the system that tailors it for any job.
+Recall my Career Profile from your memory. If anything is missing, ask me to upload the copy I kept. Ask me to upload my resume if I have one. Use it only to pick up details.
+Build a clearer, stronger and more impactful master resume. 
+
+Use strong action verbs, highlight measurable achievements, and focus on results rather than only listing responsibilities. 
+
+Make it compatible with the ATS (Applicant Tracking Systems) companies use to screen resumes. 
+
+Keep it to one page, in this order: contact, summary, education, experience, projects, skills, certifications and achievements.
+
+Keep everything truthful and professional. 
+
+If any section is weak or missing measurable impact, suggest a better way to present it.
+Then set up the tailoring system: 
+
+Whenever I paste a JD and say “resume”, reorder my sections and bullets for that role, write a cover letter for it, use the JD’s keywords only where they are true for me, and cut what does not matter. Save this rule to your memory.
+Ensure everything is true and specific. 
+
+Save my master resume to your memory in full, with every date, number and link exactly as written, and ask me to save a copy as a PDF, because I will need to upload it to you later.
