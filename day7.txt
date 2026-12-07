@@ -1,0 +1,27 @@
+Recall everything you remember about me from our earlier chats: my Career Profile with the SWOT, my master resume, my tracker, and my engine rules. If anything is missing, ask me to upload my copies.
+From today, this is what should happen when I give you a JD or say “find me a job”:
+Search: if I gave no JD, find three live openings that fit my preferences and let me pick one.
+
+
+Shortlist: score the opening against my SWOT and give the fit score.
+
+
+Evaluate: break the JD down, with the hidden expectations.
+
+
+Map: my strengths, my gaps and what to highlight for this role.
+
+
+Strategy: the best way to apply.
+
+
+Resume: a tailored version for this role.
+
+ Ask me only what you cannot find in your memory. Never repeat a question I have already answered.
+Now test it. Ask me to paste one real job opening and run all six steps in one go.
+Then give me:
+My engine rules, rewritten in under 200 words: who I am, the rules from Day 1, and this six-step flow with the words that trigger it. Save this version to your memory, replacing the old rules.
+
+
+A short checklist of what you have in your memory about me and what is still missing.
+Ensure the flow works from your memory alone. This is a test run. I am not applying today.
